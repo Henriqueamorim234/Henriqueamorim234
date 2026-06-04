@@ -39,15 +39,6 @@ A proposta é aprender na prática — errando, revisando e corrigindo. O aprend
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Henriqueamorim234&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henriqueamorim234&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 <p align="center">
   Feito com 💙 por Henrique
 </p>
